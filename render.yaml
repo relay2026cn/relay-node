@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: relay-node
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SECRET_PATH
+        value: /v2/sync/relayfallback
+      - key: TOKEN
+        value: m29f5dmpjr
+      - key: UUID_HEX
+        value: 943e1dc502a6410a84826a63744633ed
